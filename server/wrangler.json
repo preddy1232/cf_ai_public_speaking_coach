@@ -1,0 +1,27 @@
+{
+  "name": "cf-ai-public-speaking-coach-server",
+  "main": "src/index.ts",
+  "compatibility_date": "2024-10-22",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "CoachAgent",
+        "class_name": "CoachAgent"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "CoachAgent"
+      ]
+    }
+  ]
+}

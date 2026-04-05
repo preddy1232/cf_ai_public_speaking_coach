@@ -1,0 +1,12 @@
+{
+  "name": "cf_ai_public_speaking_coach",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "app",
+    "server"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces"
+  }
+}
